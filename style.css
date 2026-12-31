@@ -602,6 +602,74 @@ footer {
   font-size: 0.85rem;
 }
 
+.footer-resource-link {
+  margin-left: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.footer-resource-link:hover,
+.footer-resource-link:focus-visible {
+  color: #6e851b;
+  border-color: var(--accent);
+}
+
+.footer-resource-link:focus-visible,
+.resources-page a:focus-visible {
+  outline: 2px solid #9a7c00;
+  outline-offset: 4px;
+}
+
+.resources-header {
+  padding: 18px 8%;
+  border-bottom: 1px solid var(--border);
+}
+
+.resources-main {
+  max-width: 900px;
+  min-height: calc(100vh - 150px);
+  margin: auto;
+  padding: clamp(56px, 10vw, 110px) 8%;
+}
+
+.resources-main h1 {
+  margin: 14px 0;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  letter-spacing: -0.055em;
+}
+
+.resources-back-link {
+  display: inline-block;
+  margin-bottom: 36px;
+  color: var(--muted);
+}
+
+.resource-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 32px;
+  list-style: none;
+}
+
+.resource-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.resource-card p {
+  color: var(--muted);
+}
+
+.resource-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.resources-page footer p {
+  margin: 0;
+}
+
 @media (max-width: 700px) {
   .site-header {
     align-items: flex-start;
@@ -682,6 +750,19 @@ footer {
 
   .tool-card:last-child {
     grid-column: auto;
+  }
+
+  .resources-header {
+    padding: 16px 6%;
+  }
+
+  .resources-main {
+    min-height: calc(100vh - 130px);
+    padding: 56px 6%;
+  }
+
+  .resource-card {
+    padding: 22px;
   }
 
 }
